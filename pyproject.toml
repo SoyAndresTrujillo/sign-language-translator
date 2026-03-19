@@ -1,0 +1,9 @@
+[project]
+name = "sign-language-translator"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.10.8",
+    "pillow>=12.1.1",
+]
